@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --bg-color: #1f242d;
+    --second-bg-color: #323946;
+    --text-color: #fff;
+    --main-color: rgb(255, 98, 0);
+
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+body{
+    background: var(--second-bg-color);
+    color: var(--text-color);
+    width: 100%;
+}
+.home-img .circle{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%,-50%);
+}
+.circle:nth-child(1){
+    background-color: var(--bg-color);
+    box-shadow: inset 0 0 1rem var(--main-color),
+    0 0 1rem var(--main-color),
+    inset 0 0 2rem var(--text-color);
+    width: 38rem;
+}
+.circle:nth-child(2){
+   background-image: url("photo.jpg");
+   background-size: 100%;
+   background-position: center;
+   background-repeat: no-repeat;
+    width: 30rem;
+    border: 1rem solid white;
+    box-shadow: 
+    0 0 1rem var(--text-color),
+    inset 0 0 1rem var(--text-color),
+    0 0 2rem var(--main-color),
+    inset 0 0 2rem var(--main-color),
+    0 0 4rem var(--main-color),
+    inset 0 0 4rem var(--main-color) ;
+}
+
+.about-img img{
+    width: 32vw;
+    border-radius: 50%;
+}
+.about-img .circle1{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%,-50%);
+}
+.circle1:nth-child(1){
+    background-color: var(--bg-color);
+    box-shadow: inset 0 0 1rem var(--main-color),
+    0 0 1rem var(--main-color),
+    inset 0 0 2rem var(--text-color);
+    width: 40rem;
+}
+.circle1:nth-child(2){
+   background-image: url("photo.jpg");
+   background-size: 100%;
+   background-position: center;
+   background-repeat: no-repeat;
+    width: 35rem;
+    border: 1rem solid white;
+    box-shadow: 
+    0 0 1rem var(--text-color),
+    inset 0 0 1rem var(--text-color),
+    0 0 2rem var(--main-color),
+    inset 0 0 2rem var(--main-color),
+    0 0 4rem var(--main-color),
+    inset 0 0 4rem var(--main-color) ;
+}
